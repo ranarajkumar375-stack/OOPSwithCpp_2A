@@ -4,7 +4,6 @@
 using namespace std;
 
 class BankAccount {
-
     private:
       int accountNumber;
       string accountHolder;
@@ -16,7 +15,6 @@ class BankAccount {
         accountHolder = name;
         balance = bal;
     }
-
     void deposit(double amount){
         if (amount > 0){
             balance += amount;
@@ -26,7 +24,6 @@ class BankAccount {
             cout << "Invalid deposit amount!" << endl;
         }
     }
-
     void withdraw(double amount){
         if (amount > 0 && amount <= balance){
             balance -= amount;
@@ -36,7 +33,6 @@ class BankAccount {
             cout << "Insufficient balance or invalid amount!" << endl;
         }
     }
-
     void display() {
         cout << "\nAccount Number: " << accountNumber << endl;
         cout << "Account Holder: " << accountHolder << endl;
@@ -45,7 +41,7 @@ class BankAccount {
 };
 
 int main(){
-    BankAccount acc(101, "John", 5000);
+    BankAccount acc(101, "Vikas", 5786);
     acc.display();
     acc.deposit(1500);
     acc.withdraw(2000);

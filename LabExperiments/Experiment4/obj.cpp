@@ -10,7 +10,7 @@ int main() {
     cout << "Attendance percentages:\n";
 
     for (auto percent : attendance) {
-        cout << percent << "% ";
+        cout << percent << "% \n";
         if (percent > 75) {
             countAbove75++;
         }
