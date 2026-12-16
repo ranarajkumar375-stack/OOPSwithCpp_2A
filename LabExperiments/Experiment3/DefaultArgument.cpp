@@ -9,3 +9,4 @@ int main(){
     data();
     data("Vikas Sir");
 }
+
